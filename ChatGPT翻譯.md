@@ -1,5 +1,5 @@
 全節錄自chatGPT，看過後並理解
-```c
+```
 import openai
 openai.api_key = ''
 def translate_text(text, target_language):
